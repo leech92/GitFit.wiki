@@ -1,5 +1,8 @@
 # Technogies
-* MERN
+* MongoDB
+* Express
+* React
+* NodeJS
 * AWS
 * Google maps API
 
