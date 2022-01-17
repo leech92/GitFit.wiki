@@ -5,4 +5,7 @@
 * Christian Lee, Head of Product Testing
 
 # Work Breakdown
-* sob
+* Workouts/Splash: Marco Countryman
+* Meal Plans: Christian Lee
+* Buddies: Anna Trott-Herdrich
+* Maps: Tashi Sangpo
