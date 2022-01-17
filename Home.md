@@ -3,7 +3,7 @@ Welcome to the GitFit Wiki!
 
 Check out our live version HERE! (insert live link at a later date)
 
-* []()
-* []()
-* []()
-* []()
+* [Background and Overview](https://github.com/leech92/GitFit/wiki/Background-and-Overview)
+* [Functionality and MVP](https://github.com/leech92/GitFit/wiki/Functionality-and-MVP)
+* [Group Members and Work Breakdown](https://github.com/leech92/GitFit/wiki/Group-Members-and-Work-Breakdown)
+* [Technologies and Technical Challenges](https://github.com/leech92/GitFit/wiki/Technologies-and-Technical-Challenges)
