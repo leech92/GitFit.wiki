@@ -13,3 +13,7 @@
   * Thursday - Assist other MVPs
 * Buddies: Anna Trott-Herdrich
 * Maps: Tashi Sangpo
+ * Monday - Backend User Auth, Maps Component
+ * Tuesday - Find User Location, assist with any backend routing
+ * Wednesday - Completing Maps, assist where needed
+ * Thursday - Final CSS and other MVP Completion
