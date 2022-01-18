@@ -6,6 +6,10 @@
 
 # Work Breakdown
 * Workouts/Splash: Marco Countryman
+  * Monday - Splash/ Login
+  * Tuesday - SignUp/ Backend Exercise
+  * Wednesday - Exercise Frontend, Workout Backend
+  * Thursday - WorkOut Frontend
 * Christian Lee
   * Monday - Backend User Auth, Backend Mealplan, Backend Meal
   * Tuesday - Frontend Mealplan, Frontend Meal
