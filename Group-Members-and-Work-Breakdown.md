@@ -6,6 +6,8 @@
 
 # Work Breakdown
 * Workouts/Splash: Marco Countryman
-* Meal Plans: Christian Lee
+* Christian Lee
+** Monday
+*** Backend User Auth, Backend Mealplan, Backend Meal
 * Buddies: Anna Trott-Herdrich
 * Maps: Tashi Sangpo
