@@ -10,3 +10,5 @@
 - Users can choose to follow buddies (other users) and see their workouts and meal plans
 ## Google Maps
 - Users are able to enter their location and see nearby gyms.
+## Color Scheme and Stying
+- https://coolors.co/fb8b24-ff5349-ddfff7-028476-b7e4c7
