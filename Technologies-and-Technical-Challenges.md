@@ -1,4 +1,4 @@
-# Technogies
+# Technologies
 * MongoDB
 * Express
 * React
